@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="8c1a88a9-6f69-4d30-affc-773a7b1440fe" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/practica02_251622.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Resultados/log.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Resultados/output.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Resultados/report.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Resultados/selenium-screenshot-1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Resultados/selenium-screenshot-2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Resultados/selenium-screenshot-3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/TC_01_Agregar_Al_Carrito.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/TC_02_Flujo_Compra.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/TC_03_Navegacion_Categorias.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/TC_04_Envio_Formulario.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/TC_05_Registro_Usuario.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/TC_06_Cerrar_Sesion.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/TC_07_Visualizacion_Precios.robot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Tests/TC_08_Actualizacion_Carrito.robot" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="3Bbg35F4rAmX1ADtsfLGpNh6Kiy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/PC/PycharmProjects/practica02_251622",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\PC\PycharmProjects\practica02_251622" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\PC\PycharmProjects\practica02_251622\Resultados" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.31033.139" />
+        <option value="bundled-python-sdk-2653e85de345-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.31033.139" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8c1a88a9-6f69-4d30-affc-773a7b1440fe" name="Changes" comment="" />
+      <created>1774762981315</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774762981315</updated>
+      <workItem from="1774762982345" duration="303000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

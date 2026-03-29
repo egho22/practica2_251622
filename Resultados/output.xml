@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.3 on win32)" generated="2026-03-28T22:46:35.426230" rpa="false" schemaversion="5">
+<suite id="s1" name="TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito">
+<suite id="s1-s1" name="TC 01 Agregar Al Carrito" source="C:\Users\PC\PycharmProjects\practica02_251622\Tests\TC_01_Agregar_Al_Carrito.robot">
+<test id="s1-s1-t1" name="TC_01_Verificar_Funcionalidad_Agregar_Al_Carrito" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:35.683403" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T22:46:35.683173" elapsed="1.188333"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:36.873477" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:36.872595" elapsed="0.095467"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:36.968697" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-03-28T22:46:36.997023" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:36.968424" elapsed="0.070025"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:37.038934" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:37.038742" elapsed="0.086497"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:37.125739" level="INFO">Clicking button 'id=add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id=add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:37.125543" elapsed="0.066140"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:37.192199" level="INFO">Verifying element 'class:shopping_cart_badge' contains exact text '1'.</msg>
+<arg>class:shopping_cart_badge</arg>
+<arg>1</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-03-28T22:46:37.191986" elapsed="0.018554"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-28T22:46:37.210841" elapsed="2.112509"/>
+</kw>
+<status status="PASS" start="2026-03-28T22:46:35.682080" elapsed="3.641637"/>
+</test>
+<status status="PASS" start="2026-03-28T22:46:35.471547" elapsed="3.853315"/>
+</suite>
+<suite id="s1-s2" name="TC 02 Flujo Compra" source="C:\Users\PC\PycharmProjects\practica02_251622\Tests\TC_02_Flujo_Compra.robot">
+<test id="s1-s2-t1" name="TC_02_Verificar_Flujo_Compra_Producto" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:39.329615" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T22:46:39.329382" elapsed="1.186854"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:40.516976" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:40.516703" elapsed="0.115671"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:40.633458" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-03-28T22:46:40.664616" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:40.633028" elapsed="0.071063"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:40.704762" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:40.704503" elapsed="0.088512"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:40.793543" level="INFO">Clicking button 'id=add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id=add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:40.793315" elapsed="0.063299"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:40.857118" level="INFO">Clicking element 'class:shopping_cart_link'.</msg>
+<arg>class:shopping_cart_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:40.856937" elapsed="0.046284"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:40.903920" level="INFO">Clicking button 'id=checkout'.</msg>
+<arg>id=checkout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:40.903562" elapsed="0.055070"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:40.959171" level="INFO">Typing text 'Test' into text field 'id=first-name'.</msg>
+<arg>id=first-name</arg>
+<arg>Test</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:40.958935" elapsed="0.057987"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:41.017577" level="INFO">Typing text 'User' into text field 'id=last-name'.</msg>
+<arg>id=last-name</arg>
+<arg>User</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:41.017276" elapsed="0.058656"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:41.076852" level="INFO">Typing text '12345' into text field 'id=postal-code'.</msg>
+<arg>id=postal-code</arg>
+<arg>12345</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:41.076664" elapsed="0.056917"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:41.135663" level="INFO">Clicking button 'id=continue'.</msg>
+<arg>id=continue</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:41.135414" elapsed="0.053643"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:41.189649" level="INFO">Clicking button 'id=finish'.</msg>
+<msg time="2026-03-28T22:46:41.236213" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-28T22:46:41.236431" level="FAIL">Button with locator 'id=finish' not found.</msg>
+<arg>id=finish</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="FAIL" start="2026-03-28T22:46:41.189385" elapsed="0.049574">Button with locator 'id=finish' not found.</status>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<arg>class:complete-header</arg>
+<arg>Thank you for your order!</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="NOT RUN" start="2026-03-28T22:46:41.239353" elapsed="0.000046"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-03-28T22:46:41.239644" elapsed="0.000057"/>
+</kw>
+<status status="FAIL" start="2026-03-28T22:46:39.328800" elapsed="1.911135">Button with locator 'id=finish' not found.</status>
+</test>
+<status status="FAIL" start="2026-03-28T22:46:39.326277" elapsed="1.914690"/>
+</suite>
+<suite id="s1-s3" name="TC 03 Navegacion Categorias" source="C:\Users\PC\PycharmProjects\practica02_251622\Tests\TC_03_Navegacion_Categorias.robot">
+<test id="s1-s3-t1" name="TC_03_Verificar_Navegacion_Entre_Categorias" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:41.245233" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T22:46:41.245083" elapsed="1.234778"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:42.480751" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:42.480383" elapsed="0.108696"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:42.589659" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-03-28T22:46:42.620872" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:42.589434" elapsed="0.069943"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:42.660067" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:42.659801" elapsed="0.088489"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:42.748898" level="INFO">Selecting options from selection list 'class:product_sort_container' by value za.</msg>
+<arg>class:product_sort_container</arg>
+<arg>za</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2026-03-28T22:46:42.748660" elapsed="0.061621"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:42.827468" level="INFO">Element 'class:inventory_item_name' contains text 'Test.allTheThings() T-Shirt (Red)'.</msg>
+<arg>class:inventory_item_name</arg>
+<arg>Test.allTheThings() T-Shirt (Red)</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2026-03-28T22:46:42.810598" elapsed="0.016962"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-28T22:46:42.828008" elapsed="2.165292"/>
+</kw>
+<status status="PASS" start="2026-03-28T22:46:41.244726" elapsed="3.749033"/>
+</test>
+<status status="PASS" start="2026-03-28T22:46:41.242160" elapsed="3.752700"/>
+</suite>
+<suite id="s1-s4" name="TC 04 Envio Formulario" source="C:\Users\PC\PycharmProjects\practica02_251622\Tests\TC_04_Envio_Formulario.robot">
+<test id="s1-s4-t1" name="TC_04_Verificar_Envio_Formulario_Contacto" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:44.999685" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T22:46:44.999498" elapsed="1.144736"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:46.144947" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.144637" elapsed="0.107423"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:46.252592" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-03-28T22:46:46.280257" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.252362" elapsed="0.064338"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:46.317336" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.317115" elapsed="0.093937"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:46.411666" level="INFO">Opening url 'https://www.saucedemo.com/checkout-step-one.html'</msg>
+<arg>https://www.saucedemo.com/checkout-step-one.html</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.411476" elapsed="0.111837"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:46.523946" level="INFO">Typing text 'Robot' into text field 'id=first-name'.</msg>
+<arg>id=first-name</arg>
+<arg>Robot</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.523681" elapsed="0.109426"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:46.633809" level="INFO">Typing text 'Tester' into text field 'id=last-name'.</msg>
+<arg>id=last-name</arg>
+<arg>Tester</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.633524" elapsed="0.057091"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:46.691337" level="INFO">Typing text '00000' into text field 'id=postal-code'.</msg>
+<arg>id=postal-code</arg>
+<arg>00000</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.691084" elapsed="0.060490"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:46.752192" level="INFO">Clicking button 'id=continue'.</msg>
+<arg>id=continue</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.751948" elapsed="0.051533"/>
+</kw>
+<kw name="Page Should Not Contain" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:46.823783" level="INFO">Current page does not contain text 'Error'.</msg>
+<arg>Error</arg>
+<doc>Verifies the current page does not contain ``text``.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.804263" elapsed="0.019594"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-28T22:46:46.824124" elapsed="2.152796"/>
+</kw>
+<status status="PASS" start="2026-03-28T22:46:44.999042" elapsed="3.978284"/>
+</test>
+<status status="PASS" start="2026-03-28T22:46:44.996426" elapsed="3.981862"/>
+</suite>
+<suite id="s1-s5" name="TC 05 Registro Usuario" source="C:\Users\PC\PycharmProjects\practica02_251622\Tests\TC_05_Registro_Usuario.robot">
+<test id="s1-s5-t1" name="TC_05_Verificar_Registro_Usuario" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:48.982720" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T22:46:48.982577" elapsed="1.182697"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:50.189335" level="INFO">Element 'id=login-button' is displayed.</msg>
+<arg>id=login-button</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-28T22:46:50.165690" elapsed="0.023728"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:50.204042" level="INFO">Element 'id=user-name' is displayed.</msg>
+<arg>id=user-name</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-28T22:46:50.189876" elapsed="0.014285"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-03-28T22:46:50.204707" level="INFO">El sistema SauceDemo usa usuarios predefinidos, no permite registro manual.</msg>
+<arg>El sistema SauceDemo usa usuarios predefinidos, no permite registro manual.</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-03-28T22:46:50.204419" elapsed="0.000338"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-28T22:46:50.204930" elapsed="2.134836"/>
+</kw>
+<doc>SauceDemo no tiene registro real, validamos que el formulario de acceso sea visible.</doc>
+<status status="PASS" start="2026-03-28T22:46:48.982114" elapsed="3.357959"/>
+</test>
+<status status="PASS" start="2026-03-28T22:46:48.979536" elapsed="3.361384"/>
+</suite>
+<suite id="s1-s6" name="TC 06 Cerrar Sesion" source="C:\Users\PC\PycharmProjects\practica02_251622\Tests\TC_06_Cerrar_Sesion.robot">
+<test id="s1-s6-t1" name="TC_06_Verificar_Funcionalidad_Cerrar_Sesion" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:52.345207" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T22:46:52.345029" elapsed="1.742097"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:54.089308" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:54.088943" elapsed="0.150349"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:54.243397" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-03-28T22:46:54.279593" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:54.243008" elapsed="0.087071"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:54.331709" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:54.331447" elapsed="0.103722"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:54.435751" level="INFO">Clicking button 'id=react-burger-menu-btn'.</msg>
+<arg>id=react-burger-menu-btn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:54.435523" elapsed="0.083388"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-28T22:46:55.524430" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-28T22:46:54.523223" elapsed="1.001321"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:55.525096" level="INFO">Clicking element 'id=logout_sidebar_link'.</msg>
+<arg>id=logout_sidebar_link</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:55.524835" elapsed="0.046596"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:55.615296" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-28T22:46:55.615456" level="FAIL">Element with locator 'id=login-button' not found.</msg>
+<arg>id=login-button</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-03-28T22:46:55.571689" elapsed="0.044911">Element with locator 'id=login-button' not found.</status>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-03-28T22:46:55.616888" elapsed="0.000036"/>
+</kw>
+<status status="FAIL" start="2026-03-28T22:46:52.344620" elapsed="3.272897">Element with locator 'id=login-button' not found.</status>
+</test>
+<status status="FAIL" start="2026-03-28T22:46:52.342014" elapsed="3.277386"/>
+</suite>
+<suite id="s1-s7" name="TC 07 Visualizacion Precios" source="C:\Users\PC\PycharmProjects\practica02_251622\Tests\TC_07_Visualizacion_Precios.robot">
+<test id="s1-s7-t1" name="TC_07_Verificar_Visualizacion_Precios_Productos" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:55.625518" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T22:46:55.625316" elapsed="0.796309"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:56.422469" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<msg time="2026-03-28T22:46:56.851741" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-03-28T22:46:56.851896" level="FAIL">Element with locator 'id=user-name' not found.</msg>
+<arg>id=user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2026-03-28T22:46:56.421995" elapsed="0.431447">Element with locator 'id=user-name' not found.</status>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-03-28T22:46:56.854153" elapsed="0.000247"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-03-28T22:46:56.854767" elapsed="0.000072"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<arg>class:inventory_item_price</arg>
+<arg>$</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="NOT RUN" start="2026-03-28T22:46:56.855141" elapsed="0.000058"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-03-28T22:46:56.855432" elapsed="0.000041"/>
+</kw>
+<status status="FAIL" start="2026-03-28T22:46:55.624546" elapsed="1.231206">Element with locator 'id=user-name' not found.</status>
+</test>
+<status status="FAIL" start="2026-03-28T22:46:55.620823" elapsed="1.236815"/>
+</suite>
+<suite id="s1-s8" name="TC 08 Actualizacion Carrito" source="C:\Users\PC\PycharmProjects\practica02_251622\Tests\TC_08_Actualizacion_Carrito.robot">
+<test id="s1-s8-t1" name="TC_08_Verificar_Actualizacion_Carrito" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:56.865115" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>https://www.saucedemo.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-28T22:46:56.864801" elapsed="1.228035"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:58.094095" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:58.093506" elapsed="0.102875"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:58.196872" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-03-28T22:46:58.231682" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:58.196648" elapsed="0.077553"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:58.274680" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:58.274499" elapsed="0.090830"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:58.366013" level="INFO">Clicking button 'id=add-to-cart-sauce-labs-backpack'.</msg>
+<arg>id=add-to-cart-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:58.365800" elapsed="0.075790"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:58.442421" level="INFO">Clicking button 'id=remove-sauce-labs-backpack'.</msg>
+<arg>id=remove-sauce-labs-backpack</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-28T22:46:58.442112" elapsed="0.091482"/>
+</kw>
+<kw name="Page Should Not Contain Element" owner="SeleniumLibrary">
+<msg time="2026-03-28T22:46:58.545970" level="INFO">Current page does not contain element 'class:shopping_cart_badge'.</msg>
+<arg>class:shopping_cart_badge</arg>
+<doc>Verifies that element ``locator`` is not found on the current page.</doc>
+<status status="PASS" start="2026-03-28T22:46:58.534332" elapsed="0.011752"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-28T22:46:58.547029" elapsed="2.205725"/>
+</kw>
+<status status="PASS" start="2026-03-28T22:46:56.864062" elapsed="3.889200"/>
+</test>
+<status status="PASS" start="2026-03-28T22:46:56.859453" elapsed="3.895394"/>
+</suite>
+<status status="FAIL" start="2026-03-28T22:46:35.428171" elapsed="25.328023"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito" id="s1" pass="5" fail="3" skip="0">TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito</stat>
+<stat name="TC 01 Agregar Al Carrito" id="s1-s1" pass="1" fail="0" skip="0">TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito.TC 01 Agregar Al Carrito</stat>
+<stat name="TC 02 Flujo Compra" id="s1-s2" pass="0" fail="1" skip="0">TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito.TC 02 Flujo Compra</stat>
+<stat name="TC 03 Navegacion Categorias" id="s1-s3" pass="1" fail="0" skip="0">TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito.TC 03 Navegacion Categorias</stat>
+<stat name="TC 04 Envio Formulario" id="s1-s4" pass="1" fail="0" skip="0">TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito.TC 04 Envio Formulario</stat>
+<stat name="TC 05 Registro Usuario" id="s1-s5" pass="1" fail="0" skip="0">TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito.TC 05 Registro Usuario</stat>
+<stat name="TC 06 Cerrar Sesion" id="s1-s6" pass="0" fail="1" skip="0">TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito.TC 06 Cerrar Sesion</stat>
+<stat name="TC 07 Visualizacion Precios" id="s1-s7" pass="0" fail="1" skip="0">TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito.TC 07 Visualizacion Precios</stat>
+<stat name="TC 08 Actualizacion Carrito" id="s1-s8" pass="1" fail="0" skip="0">TC 01 Agregar Al Carrito &amp; TC 02 Flujo Compra &amp; TC 03 Navegacion Categorias &amp; TC 04 Envio Formulario &amp; TC 05 Registro Usuario &amp; TC 06 Cerrar Sesion &amp; TC 07 Visualizacion Precios &amp; TC 08 Actualizacion Carrito.TC 08 Actualizacion Carrito</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
